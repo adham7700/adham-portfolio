@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -6,12 +6,10 @@ import { ArrowLeft, Download } from "lucide-react";
 import { projects } from "../data/projects";
 import { profile } from "../data/profile";
 import ProjectCard from "../components/ProjectCard";
-import ImageLightbox from "../components/ImageLightbox";
 
 gsap.registerPlugin(ScrollTrigger);
 
 function ProjectsPage() {
-    const [lightbox, setLightbox] = useState(null);
     const pageRef = useRef(null);
 
     useEffect(() => {
@@ -38,7 +36,6 @@ function ProjectsPage() {
             gsap.utils.toArray(".project-item-wrap").forEach((wrap, idx) => {
                 const fromLeft = idx % 2 === 0;
                 const card = wrap.querySelector(".project-showcase-card");
-                const figures = wrap.querySelectorAll(".project-figure");
                 const details = wrap.querySelectorAll(".project-detail-box");
                 const badges = wrap.querySelectorAll(".project-tech-badge");
 
@@ -62,21 +59,6 @@ function ProjectsPage() {
                     });
                 }
 
-                if (figures.length) {
-                    tl.from(
-                        figures,
-                        {
-                            y: 18,
-                            opacity: 0,
-                            duration: 0.6,
-                            stagger: 0.16,
-                            ease: "power3.out",
-                            clearProps: "transform,opacity",
-                        },
-                        "-=0.45"
-                    );
-                }
-
                 if (details.length) {
                     tl.from(
                         details,
@@ -88,7 +70,7 @@ function ProjectsPage() {
                             ease: "power2.out",
                             clearProps: "transform,opacity",
                         },
-                        "-=0.3"
+                        "-=0.4"
                     );
                 }
 
@@ -128,8 +110,7 @@ function ProjectsPage() {
                         </h1>
                         <p className="muted projects-page-intro">
                             Real systems I engineered across .NET backend services, full-stack
-                            web applications, and legacy Android UI innovation. Click any
-                            preview image to inspect it in full-screen lightbox view.
+                            web applications, networking automation, and legacy Android UI innovation.
                         </p>
                     </div>
 
@@ -147,31 +128,10 @@ function ProjectsPage() {
             <div className="projects-showcase-list">
                 {projects.map((project) => (
                     <div key={project.id} className="project-item-wrap">
-                        <ProjectCard
-                            project={project}
-                            onOpenImage={(proj, index) =>
-                                setLightbox({
-                                    projectTitle: proj.name,
-                                    images: proj.images,
-                                    index,
-                                })
-                            }
-                        />
+                        <ProjectCard project={project} />
                     </div>
                 ))}
             </div>
-
-            {lightbox && (
-                <ImageLightbox
-                    projectTitle={lightbox.projectTitle}
-                    images={lightbox.images}
-                    activeIndex={lightbox.index}
-                    onClose={() => setLightbox(null)}
-                    onChangeIndex={(nextIdx) =>
-                        setLightbox((prev) => (prev ? { ...prev, index: nextIdx } : null))
-                    }
-                />
-            )}
         </main>
     );
 }
