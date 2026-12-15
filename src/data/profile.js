@@ -10,7 +10,7 @@ export const profile = {
     phone: "+20 109 803 2870",
     github: "https://github.com/adham7700",
     linkedin: "https://linkedin.com/in/adham-mohamed12",
-    cvUrl: "/Adham_Mohamed_CV.pdf",
+    cvUrl: `${import.meta.env.BASE_URL}Adham_Mohamed_CV.pdf`,
     cvFileName: "Adham_Mohamed_CV.pdf",
     publication: {
         title: "A New Approach for Arabic Sign Language Recognition (ArSLR)",

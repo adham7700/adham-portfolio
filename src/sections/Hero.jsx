@@ -169,10 +169,22 @@ function Hero() {
                                 </div>
 
                                 <div className="proj-win-actions">
-                                    <Link to="/projects" className="proj-win-btn">
-                                        <Globe size={11} />
-                                        <span>View</span>
-                                    </Link>
+                                    {p.liveUrl ? (
+                                        <a
+                                            href={p.liveUrl}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            className="proj-win-btn"
+                                        >
+                                            <Globe size={11} />
+                                            <span>Live</span>
+                                        </a>
+                                    ) : (
+                                        <Link to="/projects" className="proj-win-btn">
+                                            <Globe size={11} />
+                                            <span>Details</span>
+                                        </Link>
+                                    )}
                                     {p.githubUrl && (
                                         <a
                                             href={p.githubUrl}

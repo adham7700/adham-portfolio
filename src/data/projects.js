@@ -71,7 +71,7 @@ export const projects = [
             "React",
             "JWT & OAuth2",
         ],
-        githubUrl: "https://github.com/adham7700",
+        githubUrl: null,
         liveUrl: null,
         images: [
             {
@@ -117,7 +117,7 @@ export const projects = [
             "Web API",
             "C#",
         ],
-        githubUrl: "https://github.com/adham7700",
+        githubUrl: "https://github.com/adham7700/Project_API_Hospital",
         liveUrl: null,
         images: [
             {
@@ -160,7 +160,7 @@ export const projects = [
         contribution:
             "Designed and built a clean, low-overhead touch interface paired with a dedicated integrated browser tailored for Android 4.2 hardware, replacing dated stock menus with a cohesive modern experience.",
         stack: ["Android 4.2 (API 17)", "Custom Launcher UI", "Integrated Browser"],
-        githubUrl: "https://github.com/adham7700",
+        githubUrl: null,
         liveUrl: null,
         images: [
             {
