@@ -428,7 +428,7 @@ function MobileDevCard({ onOpenProjects }) {
                 <code>
                     <span className="c-kw">const</span> engineer = {"{\n"}
                     {"  "}name: <span className="c-str">&quot;Adham Mohamed&quot;</span>,{"\n"}
-                    {"  "}role: <span className="c-str">&quot;.NET &amp; Full Stack&quot;</span>,{"\n"}
+                    {"  "}role: <span className="c-str">&quot;Node js &amp; Full Stack&quot;</span>,{"\n"}
                     {"  "}backend: [<span className="c-str">&quot;ASP.NET Core&quot;</span>,{" "}
                     <span className="c-str">&quot;Node.js&quot;</span>],{"\n"}
                     {"  "}data: [<span className="c-str">&quot;SQL Server&quot;</span>,{" "}
