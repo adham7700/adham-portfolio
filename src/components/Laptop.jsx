@@ -7,6 +7,7 @@ import {
     ContactShadows,
     Sparkles,
     useGLTF,
+    useProgress,
 } from "@react-three/drei";
 import * as THREE from "three";
 import { profile } from "../data/profile";
@@ -386,12 +387,10 @@ function LaptopModel({ onOpenProjects, reducedMotion }) {
             rotation={[0.06, -0.18, 0]}
             scale={1.12}
         >
-            <rectAreaLight
-                width={2.6}
-                height={1.65}
-                intensity={24}
+            <pointLight
+                intensity={14}
+                distance={5}
                 color="#22ff88"
-                rotation={[-0.15, Math.PI, 0]}
                 position={[0, 1.0, -1.15]}
             />
 
@@ -477,81 +476,93 @@ function Laptop3D({ onOpenProjects }) {
         };
     }, []);
 
+    const { active, progress } = useProgress();
+    const isReady = !active && progress >= 100;
+
     if (isMobile) {
         return <MobileDevCard onOpenProjects={onOpenProjects} />;
     }
 
     return (
         <div className="scene">
-            <Canvas
-                dpr={[1, 2]}
-                gl={{ antialias: true, alpha: true }}
-                camera={{ position: [0, 0.8, 7.15], fov: 36 }}
-            >
-                <ambientLight intensity={0.55} />
-                <directionalLight position={[2, 5, 5]} intensity={1.3} color="#f4f8ff" />
-                <spotLight
-                    position={[-6, 1.5, 2.5]}
-                    angle={0.55}
-                    penumbra={1}
-                    intensity={22}
-                    color="#22ff88"
-                />
-                <pointLight position={[5.5, 2.5, 3]} intensity={14} color="#22d3ee" />
-                <pointLight position={[4.5, -2, 2]} intensity={8} color="#8a5cff" />
+            {!isReady && (
+                <div className="scene-placeholder" aria-hidden="true">
+                    <span className="tag">
+                        Loading 3D Workspace… {Math.round(progress)}%
+                    </span>
+                </div>
+            )}
 
-                <Environment resolution={256}>
-                    <Lightformer
-                        form="rect"
-                        intensity={2.4}
-                        color="#ffffff"
-                        position={[0, 6, 3]}
-                        scale={[10, 3, 1]}
-                        target={[0, 0, 0]}
+            <div className={`scene-canvas-wrap ${isReady ? "ready" : ""}`}>
+                <Canvas
+                    dpr={[1, 1.5]}
+                    gl={{ antialias: true, alpha: true }}
+                    camera={{ position: [0, 0.8, 7.15], fov: 36 }}
+                >
+                    <directionalLight position={[2, 5, 5]} intensity={1.2} color="#f4f8ff" />
+                    <spotLight
+                        position={[-6, 1.5, 2.5]}
+                        angle={0.55}
+                        penumbra={1}
+                        intensity={22}
+                        color="#22ff88"
                     />
-                    <Lightformer
-                        form="rect"
-                        intensity={1.6}
-                        color="#d8f5e5"
-                        position={[-6, 2, 2]}
-                        scale={[6, 3, 1]}
-                        target={[0, 0, 0]}
-                    />
-                    <Lightformer
-                        form="rect"
-                        intensity={1.5}
-                        color="#d6f4ff"
-                        position={[6, 2, 2]}
-                        scale={[6, 3, 1]}
-                        target={[0, 0, 0]}
-                    />
-                </Environment>
+                    <pointLight position={[5.5, 2.5, 3]} intensity={14} color="#22d3ee" />
 
-                <Sparkles
-                    count={reducedMotion ? 16 : 38}
-                    scale={[7.5, 4.5, 4]}
-                    size={1.6}
-                    speed={reducedMotion ? 0 : 0.2}
-                    opacity={0.32}
-                    color="#22ff88"
-                />
+                    <Environment resolution={128}>
+                        <Lightformer
+                            form="rect"
+                            intensity={2.4}
+                            color="#ffffff"
+                            position={[0, 6, 3]}
+                            scale={[10, 3, 1]}
+                            target={[0, 0, 0]}
+                        />
+                        <Lightformer
+                            form="rect"
+                            intensity={1.6}
+                            color="#d8f5e5"
+                            position={[-6, 2, 2]}
+                            scale={[6, 3, 1]}
+                            target={[0, 0, 0]}
+                        />
+                        <Lightformer
+                            form="rect"
+                            intensity={1.5}
+                            color="#d6f4ff"
+                            position={[6, 2, 2]}
+                            scale={[6, 3, 1]}
+                            target={[0, 0, 0]}
+                        />
+                    </Environment>
 
-                <Suspense fallback={null}>
-                    <LaptopModel
-                        onOpenProjects={onOpenProjects}
-                        reducedMotion={reducedMotion}
+                    <Sparkles
+                        count={reducedMotion ? 16 : 32}
+                        scale={[7.5, 4.5, 4]}
+                        size={1.6}
+                        speed={reducedMotion ? 0 : 0.2}
+                        opacity={0.32}
+                        color="#22ff88"
                     />
-                </Suspense>
 
-                <ContactShadows
-                    position={[0, -1.25, 0]}
-                    opacity={0.75}
-                    scale={11}
-                    blur={2.4}
-                    far={4}
-                    color="#003d1f"
-                />
-            </Canvas>
+                    <Suspense fallback={null}>
+                        <LaptopModel
+                            onOpenProjects={onOpenProjects}
+                            reducedMotion={reducedMotion}
+                        />
+                    </Suspense>
+
+                    <ContactShadows
+                        position={[0, -1.25, 0]}
+                        opacity={0.75}
+                        scale={11}
+                        blur={2.4}
+                        far={4}
+                        resolution={256}
+                        color="#003d1f"
+                    />
+                </Canvas>
+            </div>
         </div>
     );
 }
