@@ -1,19 +1,25 @@
-# React + Vite
+# Adham Mohamed — Full Stack Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interactive developer portfolio built with **React**, **Vite**, and **React Three Fiber**, featuring a 3D laptop showcase, terminal-inspired UI, and responsive project views.
 
-Currently, two official plugins are available:
+**Live Demo:** [adham7700.github.io/adham-portfolio](https://adham7700.github.io/adham-portfolio/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Interactive 3D Scene:** Custom 3D laptop centerpiece powered by React Three Fiber and Three.js with embedded screen navigation.
+- **Sections & Navigation:** Home, About, Technical Skills, Experience Timeline, and Featured Projects.
+- **Responsive Layout:** Adapts cleanly across desktop and mobile viewports with a collapsible navigation menu.
+- **Fast Development & Build:** Powered by Vite with Hot Module Replacement (HMR) and React Compiler optimization.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Tech Stack
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+- **Frontend:** React, Vite, JavaScript (ES6+), CSS3
+- **3D & Graphics:** Three.js, React Three Fiber
+- **Deployment:** GitHub Pages
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/adham7700/adham-portfolio.git](https://github.com/adham7700/adham-portfolio.git)
+   cd adham-portfolio
