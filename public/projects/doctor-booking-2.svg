@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060c09"/>
+      <stop offset="55%" stop-color="#08130e"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="82%" r="45%">
+      <stop offset="0%" stop-color="#22ff88" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22ff88" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect width="960" height="600" fill="url(#grid)"/>
+  <rect width="960" height="600" fill="url(#glow1)"/>
+  <rect width="960" height="600" fill="url(#glow2)"/>
+
+  <rect x="36" y="32" width="888" height="536" rx="16" fill="#07100c" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="36" y="32" width="888" height="44" rx="16" fill="#0b1812"/>
+  <rect x="36" y="60" width="888" height="16" fill="#0b1812"/>
+  <line x1="36" y1="76" x2="924" y2="76" stroke="#22d3ee" stroke-opacity="0.18"/>
+  <circle cx="62" cy="54" r="6" fill="#ff5f56"/>
+  <circle cx="82" cy="54" r="6" fill="#ffbd2e"/>
+  <circle cx="102" cy="54" r="6" fill="#27c93f"/>
+  <text x="126" y="59" fill="#cde7d6" font-family="monospace" font-size="14" font-weight="700">Doctor Booking — Availability & Reminders</text>
+  <rect x="690" y="42" width="214" height="24" rx="12" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="797" y="58" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="11" font-weight="700">IMAGE 2 · WORKFLOW</text>
+
+  <text x="64" y="114" fill="#e8f5ec" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Doctor Schedule Management & Reminder API</text>
+  <text x="64" y="136" fill="#89a896" font-family="monospace" font-size="12">Entity Framework Core · SQL Server · Third-Party Reminder API</text>
+
+  
+      <rect x="64" y="160" width="460" height="338" rx="12" fill="#0a1510" stroke="#22d3ee" stroke-opacity="0.25"/>
+      <text x="84" y="190" fill="#22d3ee" font-family="monospace" font-size="13" font-weight="700">RELATIONAL DATA MODEL</text>
+      <rect x="84" y="212" width="196" height="114" rx="8" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.25"/>
+      <text x="100" y="238" fill="#22ff88" font-family="monospace" font-size="12" font-weight="700">Doctors</text>
+      <text x="100" y="262" fill="#89a896" font-family="monospace" font-size="11">• DoctorId (PK)</text>
+      <text x="100" y="282" fill="#89a896" font-family="monospace" font-size="11">• Specialty</text>
+      <text x="100" y="302" fill="#89a896" font-family="monospace" font-size="11">• AvailabilitySlots</text>
+
+      <rect x="304" y="212" width="196" height="114" rx="8" fill="#0e1e17" stroke="#22d3ee" stroke-opacity="0.25"/>
+      <text x="320" y="238" fill="#22d3ee" font-family="monospace" font-size="12" font-weight="700">Appointments</text>
+      <text x="320" y="262" fill="#89a896" font-family="monospace" font-size="11">• AppointmentId (PK)</text>
+      <text x="320" y="282" fill="#89a896" font-family="monospace" font-size="11">• PatientId / DoctorId</text>
+      <text x="320" y="302" fill="#89a896" font-family="monospace" font-size="11">• ReminderStatus</text>
+
+      <rect x="84" y="346" width="416" height="126" rx="8" fill="#0d1a14" stroke="#22ff88" stroke-opacity="0.2"/>
+      <text x="100" y="376" fill="#e8f5ec" font-family="monospace" font-size="12" font-weight="700">Patients &amp; Clinic Schedules</text>
+      <text x="100" y="402" fill="#89a896" font-family="monospace" font-size="11">EF Core migrations, validated time slots, and</text>
+      <text x="100" y="422" fill="#89a896" font-family="monospace" font-size="11">clean separation between MVC controllers &amp; services.</text>
+    
+  
+      <rect x="544" y="160" width="352" height="338" rx="12" fill="#0a1510" stroke="#22ff88" stroke-opacity="0.22"/>
+      <text x="564" y="190" fill="#22ff88" font-family="monospace" font-size="13" font-weight="700">AUTOMATED REMINDER API</text>
+      <rect x="564" y="214" width="312" height="92" rx="8" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.28"/>
+      <text x="580" y="242" fill="#22ff88" font-family="monospace" font-size="12">POST /api/reminders/dispatch</text>
+      <text x="580" y="266" fill="#cde7d6" font-family="monospace" font-size="11">Triggers automated reminder</text>
+      <text x="580" y="284" fill="#cde7d6" font-family="monospace" font-size="11">notifications before clinic visits.</text>
+
+      <rect x="564" y="324" width="312" height="148" rx="8" fill="#0e1c16" stroke="#22d3ee" stroke-opacity="0.22"/>
+      <text x="580" y="354" fill="#22d3ee" font-family="monospace" font-size="12" font-weight="700">KEY CAPABILITIES</text>
+      <text x="580" y="382" fill="#cde7d6" font-family="monospace" font-size="11">• Patient booking &amp; rescheduling</text>
+      <text x="580" y="406" fill="#cde7d6" font-family="monospace" font-size="11">• Doctor shift &amp; slot management</text>
+      <text x="580" y="430" fill="#cde7d6" font-family="monospace" font-size="11">• Automated third-party alerts</text>
+    
+
+  <rect x="64" y="520" width="832" height="28" rx="6" fill="#0a1610" stroke="#22d3ee" stroke-opacity="0.16"/>
+  <text x="80" y="538" fill="#7da08d" font-family="monospace" font-size="11">ILLUSTRATIVE UI PREVIEW — REPLACE WITH REAL PROJECT SCREENSHOT IN public/projects/</text>
+</svg>

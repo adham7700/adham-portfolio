@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060c09"/>
+      <stop offset="55%" stop-color="#08130e"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#22ff88" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22ff88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="82%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#22ff88" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect width="960" height="600" fill="url(#grid)"/>
+  <rect width="960" height="600" fill="url(#glow1)"/>
+  <rect width="960" height="600" fill="url(#glow2)"/>
+
+  <rect x="36" y="32" width="888" height="536" rx="16" fill="#07100c" fill-opacity="0.92" stroke="#22ff88" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="36" y="32" width="888" height="44" rx="16" fill="#0b1812"/>
+  <rect x="36" y="60" width="888" height="16" fill="#0b1812"/>
+  <line x1="36" y1="76" x2="924" y2="76" stroke="#22ff88" stroke-opacity="0.18"/>
+  <circle cx="62" cy="54" r="6" fill="#ff5f56"/>
+  <circle cx="82" cy="54" r="6" fill="#ffbd2e"/>
+  <circle cx="102" cy="54" r="6" fill="#27c93f"/>
+  <text x="126" y="59" fill="#cde7d6" font-family="monospace" font-size="14" font-weight="700">PaymentOrderManager — Overview</text>
+  <rect x="690" y="42" width="214" height="24" rx="12" fill="#22ff88" fill-opacity="0.12" stroke="#22ff88" stroke-opacity="0.4"/>
+  <text x="797" y="58" text-anchor="middle" fill="#22ff88" font-family="monospace" font-size="11" font-weight="700">IMAGE 1 · OVERVIEW</text>
+
+  <text x="64" y="114" fill="#e8f5ec" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Order & Approval Workflow Dashboard</text>
+  <text x="64" y="136" fill="#89a896" font-family="monospace" font-size="12">Real-time Socket.io updates · Role-Based Access (Viewer / Admin / SuperUser)</text>
+
+  
+      <rect x="64" y="160" width="490" height="338" rx="12" fill="#0a1510" stroke="#22ff88" stroke-opacity="0.2"/>
+      <text x="84" y="190" fill="#22ff88" font-family="monospace" font-size="13" font-weight="700">ACTIVE PAYMENT ORDERS</text>
+      <rect x="84" y="208" width="450" height="58" rx="8" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.22"/>
+      <text x="100" y="232" fill="#e8f5ec" font-family="sans-serif" font-size="14" font-weight="700">#PO-1042 · Supply Purchase Order</text>
+      <text x="100" y="252" fill="#89a896" font-family="monospace" font-size="11">Status: Approved · Synced via Socket.io</text>
+      <rect x="444" y="222" width="76" height="26" rx="13" fill="#22ff88" fill-opacity="0.18"/>
+      <text x="482" y="239" text-anchor="middle" fill="#22ff88" font-family="monospace" font-size="11">APPROVED</text>
+
+      <rect x="84" y="280" width="450" height="58" rx="8" fill="#0e1e17" stroke="#22d3ee" stroke-opacity="0.25"/>
+      <text x="100" y="304" fill="#e8f5ec" font-family="sans-serif" font-size="14" font-weight="700">#PO-1043 · Wallet Deposit (addMoney)</text>
+      <text x="100" y="324" fill="#89a896" font-family="monospace" font-size="11">Role: SuperUser · Aggregation query</text>
+      <rect x="444" y="294" width="76" height="26" rx="13" fill="#22d3ee" fill-opacity="0.18"/>
+      <text x="482" y="311" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="11">PENDING</text>
+
+      <rect x="84" y="352" width="450" height="58" rx="8" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.18"/>
+      <text x="100" y="376" fill="#e8f5ec" font-family="sans-serif" font-size="14" font-weight="700">#PO-1044 · Monthly Ledger Reset</text>
+      <text x="100" y="396" fill="#89a896" font-family="monospace" font-size="11">Audit logged · Zero page refresh</text>
+      <rect x="444" y="366" width="76" height="26" rx="13" fill="#22ff88" fill-opacity="0.15"/>
+      <text x="482" y="383" text-anchor="middle" fill="#22ff88" font-family="monospace" font-size="11">VERIFIED</text>
+
+      <rect x="84" y="426" width="450" height="52" rx="8" fill="#07120d" stroke="#22ff88" stroke-opacity="0.12"/>
+      <text x="100" y="456" fill="#7da08d" font-family="monospace" font-size="12">React · Node.js · Express.js · MongoDB · Socket.io</text>
+    
+  
+      <rect x="574" y="160" width="322" height="160" rx="12" fill="#0a1510" stroke="#22d3ee" stroke-opacity="0.25"/>
+      <text x="594" y="190" fill="#22d3ee" font-family="monospace" font-size="13" font-weight="700">WALLET LEDGER</text>
+      <rect x="594" y="206" width="282" height="36" rx="6" fill="#0e1e17"/>
+      <text x="610" y="229" fill="#cde7d6" font-family="monospace" font-size="12">Operations: purchase / addMoney / reset</text>
+      <rect x="594" y="254" width="282" height="44" rx="6" fill="#0e1e17"/>
+      <text x="610" y="281" fill="#22ff88" font-family="monospace" font-size="12">Live Broadcast: Connected</text>
+
+      <rect x="574" y="338" width="322" height="160" rx="12" fill="#0a1510" stroke="#22ff88" stroke-opacity="0.2"/>
+      <text x="594" y="368" fill="#22ff88" font-family="monospace" font-size="13" font-weight="700">ROLE PERMISSIONS</text>
+      <text x="594" y="398" fill="#cde7d6" font-family="monospace" font-size="12">• Viewer — Read receipts &amp; reports</text>
+      <text x="594" y="424" fill="#cde7d6" font-family="monospace" font-size="12">• Admin — Create &amp; approve orders</text>
+      <text x="594" y="450" fill="#cde7d6" font-family="monospace" font-size="12">• SuperUser — Wallet &amp; audit control</text>
+    
+
+  <rect x="64" y="520" width="832" height="28" rx="6" fill="#0a1610" stroke="#22ff88" stroke-opacity="0.16"/>
+  <text x="80" y="538" fill="#7da08d" font-family="monospace" font-size="11">ILLUSTRATIVE UI PREVIEW — REPLACE WITH REAL PROJECT SCREENSHOT IN public/projects/</text>
+</svg>

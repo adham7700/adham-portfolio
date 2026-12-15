@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060c09"/>
+      <stop offset="55%" stop-color="#08130e"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#22ff88" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22ff88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="82%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#22ff88" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <rect width="960" height="600" fill="url(#grid)"/>
+  <rect width="960" height="600" fill="url(#glow1)"/>
+  <rect width="960" height="600" fill="url(#glow2)"/>
+
+  <rect x="36" y="32" width="888" height="536" rx="16" fill="#07100c" fill-opacity="0.92" stroke="#22ff88" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="36" y="32" width="888" height="44" rx="16" fill="#0b1812"/>
+  <rect x="36" y="60" width="888" height="16" fill="#0b1812"/>
+  <line x1="36" y1="76" x2="924" y2="76" stroke="#22ff88" stroke-opacity="0.18"/>
+  <circle cx="62" cy="54" r="6" fill="#ff5f56"/>
+  <circle cx="82" cy="54" r="6" fill="#ffbd2e"/>
+  <circle cx="102" cy="54" r="6" fill="#27c93f"/>
+  <text x="126" y="59" fill="#cde7d6" font-family="monospace" font-size="14" font-weight="700">Doctor Booking — Scheduling Portal</text>
+  <rect x="690" y="42" width="214" height="24" rx="12" fill="#22ff88" fill-opacity="0.12" stroke="#22ff88" stroke-opacity="0.4"/>
+  <text x="797" y="58" text-anchor="middle" fill="#22ff88" font-family="monospace" font-size="11" font-weight="700">IMAGE 1 · OVERVIEW</text>
+
+  <text x="64" y="114" fill="#e8f5ec" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Patient Scheduling & Clinic Booking Interface</text>
+  <text x="64" y="136" fill="#89a896" font-family="monospace" font-size="12">DEPI Capstone · ASP.NET Core MVC · Entity Framework Core · SQL Server</text>
+
+  
+      <rect x="64" y="160" width="520" height="338" rx="12" fill="#0a1510" stroke="#22ff88" stroke-opacity="0.22"/>
+      <text x="84" y="190" fill="#22ff88" font-family="monospace" font-size="13" font-weight="700">APPOINTMENT BOOKING FLOW</text>
+      <rect x="84" y="210" width="480" height="72" rx="8" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.25"/>
+      <text x="102" y="238" fill="#e8f5ec" font-family="sans-serif" font-size="15" font-weight="700">1. Select Specialty &amp; Doctor Availability</text>
+      <text x="102" y="262" fill="#89a896" font-family="monospace" font-size="12">Live slot filtering backed by Entity Framework Core &amp; SQL Server</text>
+
+      <rect x="84" y="298" width="480" height="72" rx="8" fill="#0e1e17" stroke="#22d3ee" stroke-opacity="0.25"/>
+      <text x="102" y="326" fill="#e8f5ec" font-family="sans-serif" font-size="15" font-weight="700">2. Confirm Patient Appointment Slot</text>
+      <text x="102" y="350" fill="#89a896" font-family="monospace" font-size="12">Conflict-free booking validation and relational schedule records</text>
+
+      <rect x="84" y="386" width="480" height="72" rx="8" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.2"/>
+      <text x="102" y="414" fill="#e8f5ec" font-family="sans-serif" font-size="15" font-weight="700">3. Automated Reminder Notification</text>
+      <text x="102" y="438" fill="#89a896" font-family="monospace" font-size="12">Third-party Web API integration for scheduled patient reminders</text>
+    
+  
+      <rect x="604" y="160" width="292" height="338" rx="12" fill="#0a1510" stroke="#22d3ee" stroke-opacity="0.24"/>
+      <text x="624" y="190" fill="#22d3ee" font-family="monospace" font-size="13" font-weight="700">DOCTOR AVAILABILITY</text>
+      <rect x="624" y="212" width="118" height="44" rx="6" fill="#22ff88" fill-opacity="0.14" stroke="#22ff88" stroke-opacity="0.4"/>
+      <text x="683" y="239" text-anchor="middle" fill="#22ff88" font-family="monospace" font-size="12">09:30 AM</text>
+      <rect x="758" y="212" width="118" height="44" rx="6" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.2"/>
+      <text x="817" y="239" text-anchor="middle" fill="#cde7d6" font-family="monospace" font-size="12">10:15 AM</text>
+      <rect x="624" y="270" width="118" height="44" rx="6" fill="#0e1e17" stroke="#22ff88" stroke-opacity="0.2"/>
+      <text x="683" y="297" text-anchor="middle" fill="#cde7d6" font-family="monospace" font-size="12">11:00 AM</text>
+      <rect x="758" y="270" width="118" height="44" rx="6" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.4"/>
+      <text x="817" y="297" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="12">01:30 PM</text>
+
+      <rect x="624" y="340" width="252" height="132" rx="8" fill="#0e1c16"/>
+      <text x="640" y="370" fill="#22ff88" font-family="monospace" font-size="12" font-weight="700">DEPI CAPSTONE</text>
+      <text x="640" y="396" fill="#cde7d6" font-family="monospace" font-size="11">Built end-to-end from schema</text>
+      <text x="640" y="416" fill="#cde7d6" font-family="monospace" font-size="11">design to ASP.NET Core MVC</text>
+      <text x="640" y="436" fill="#cde7d6" font-family="monospace" font-size="11">views and Web API integration.</text>
+    
+
+  <rect x="64" y="520" width="832" height="28" rx="6" fill="#0a1610" stroke="#22ff88" stroke-opacity="0.16"/>
+  <text x="80" y="538" fill="#7da08d" font-family="monospace" font-size="11">ILLUSTRATIVE UI PREVIEW — REPLACE WITH REAL PROJECT SCREENSHOT IN public/projects/</text>
+</svg>
