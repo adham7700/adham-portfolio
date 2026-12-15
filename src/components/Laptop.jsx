@@ -153,7 +153,7 @@ function ScreenPages({ activeTab, onOpenProjects }) {
         <div className="screen-body">
             <div className="screen-panel">
                 <h3>
-                    .NET Backend &amp;
+                    Node js Backend &amp;
                     <br />
                     <span>Full Stack Dev</span>
                 </h3>
