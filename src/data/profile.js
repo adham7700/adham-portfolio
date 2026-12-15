@@ -1,10 +1,10 @@
 export const profile = {
     name: "Adham Mohamed",
     shortName: "Adham",
-    title: ".NET Backend Developer | Full Stack Developer",
+    title: "Backend Developer — Node.js · Express · MongoDB · React",
     headline: "I BUILD RELIABLE DIGITAL EXPERIENCES.",
     tagline:
-        "Backend-focused Full Stack Developer building scalable ASP.NET Core & Node.js APIs, secure role-based systems, and modern React web applications.",
+        "Backend-focused Full Stack Developer building scalable Node.js, Express & ASP.NET Core APIs, MongoDB & SQL systems, and modern React web applications.",
     location: "Cairo, Egypt",
     email: "madham7700@gmail.com",
     phone: "+20 109 803 2870",

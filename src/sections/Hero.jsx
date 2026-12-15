@@ -87,8 +87,17 @@ function Hero() {
                     </p>
 
                     <p className="muted hero-sub hero-reveal">
-                        Full Stack Developer crafting fast, scalable and modern web apps
-                        that drive impact.
+                        Backend Developer — Node.js · Express · MongoDB · React. Crafting
+                        fast, scalable APIs and modern web apps that drive impact.{" "}
+                        <a
+                            href="https://payment-order-manager-app.vercel.app/"
+                            target="_blank"
+                            rel="noreferrer"
+                            className="green"
+                            style={{ textDecoration: "underline", fontWeight: 600 }}
+                        >
+                            Live Demo ↗
+                        </a>
                     </p>
 
                     {/* 4 Compact Inline Feature Highlights beneath Hero Text */}

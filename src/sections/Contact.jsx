@@ -73,7 +73,7 @@ function Contact() {
 
             <footer className="site-footer">
                 <span>© {CURRENT_YEAR} {profile.name}</span>
-                <span className="muted">.NET Backend &amp; Full Stack Developer</span>
+                <span className="muted">Backend Developer — Node.js · Express · MongoDB · React</span>
             </footer>
         </Section>
     );
