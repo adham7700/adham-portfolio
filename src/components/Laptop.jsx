@@ -153,13 +153,13 @@ function ScreenPages({ activeTab, onOpenProjects }) {
         <div className="screen-body">
             <div className="screen-panel">
                 <h3>
-                    Node js Backend &amp;
+                    Node.js Backend &amp;
                     <br />
                     <span>Full Stack Dev</span>
                 </h3>
                 <p>
                     Architecting secure APIs, real-time workflows, and scalable web
-                    applications with ASP.NET Core, Node.js, and React.
+                    applications with Node.js, Express, MongoDB, and React.
                 </p>
                 <button
                     type="button"
@@ -174,11 +174,11 @@ function ScreenPages({ activeTab, onOpenProjects }) {
                 <code>
                     <span className="c-kw">const</span> developer = {"{\n"}
                     {"  "}name: <span className="c-str">&quot;Adham Mohamed&quot;</span>,{"\n"}
-                    {"  "}focus: <span className="c-str">&quot;.NET &amp; Full Stack&quot;</span>,{"\n"}
-                    {"  "}stack: [<span className="c-str">&quot;ASP.NET Core&quot;</span>,{"\n"}
-                    {"    "}<span className="c-str">&quot;React&quot;</span>,{" "}
-                    <span className="c-str">&quot;Node.js&quot;</span>,{" "}
-                    <span className="c-str">&quot;SQL&quot;</span>],{"\n"}
+                    {"  "}focus: <span className="c-str">&quot;Node.js &amp; Full Stack&quot;</span>,{"\n"}
+                    {"  "}stack: [<span className="c-str">&quot;Node.js&quot;</span>,{"\n"}
+                    {"    "}<span className="c-str">&quot;Express&quot;</span>,{" "}
+                    <span className="c-str">&quot;MongoDB&quot;</span>,{" "}
+                    <span className="c-str">&quot;React&quot;</span>],{"\n"}
                     {"  "}location: <span className="c-str">&quot;Cairo, Egypt&quot;</span>
                     {"\n"}
                     {"}"};
@@ -254,7 +254,7 @@ function SideCards({ onOpenProjects }) {
                             <p>
                                 <span className="prompt">$ cat focus.txt</span>
                                 <br />
-                                ASP.NET Core · Node.js · React
+                                Node.js · Express · MongoDB · React
                             </p>
                             <p>
                                 <span className="prompt">$ echo $LOCATION</span>
@@ -277,23 +277,23 @@ function SideCards({ onOpenProjects }) {
                                 <span className="c-kw">const</span> profile = {"{\n"}
                                 {"  "}degree: <span className="c-str">&quot;B.Sc. CS&quot;</span>,{"\n"}
                                 {"  "}uni: <span className="c-str">&quot;Ain Shams&quot;</span>,{"\n"}
-                                {"  "}core: <span className="c-str">&quot;.NET &amp; React&quot;</span>
+                                {"  "}core: <span className="c-str">&quot;Node.js &amp; React&quot;</span>
                                 {"\n"}
                                 {"}"};
                             </code>
                         </pre>
                         <div className="about-stats">
                             <div>
-                                <strong>.NET</strong>
-                                <span>ASP.NET Core</span>
+                                <strong>Node.js</strong>
+                                <span>&amp; Express.js</span>
                             </div>
                             <div>
-                                <strong>SQL</strong>
-                                <span>&amp; MongoDB</span>
+                                <strong>MongoDB</strong>
+                                <span>&amp; SQL Server</span>
                             </div>
                             <div>
-                                <strong>Redis</strong>
-                                <span>Caching &amp; Speed</span>
+                                <strong>React</strong>
+                                <span>Modern UI</span>
                             </div>
                             <div>
                                 <strong>AI</strong>
